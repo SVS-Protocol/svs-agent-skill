@@ -1,0 +1,4 @@
+interface:
+  display_name: "SVS Action Authorization"
+  short_description: "Authorize and verify Solana agent actions with SVS"
+  default_prompt: "Route this consequential Solana agent action through SVS and fail closed until the exact action proof passes."
