@@ -19,7 +19,7 @@ policy-checked, human-approved when required, and independently verifiable.
 
 ## Agent workflow
 
-1. Install the SDK: `npm install @svsprotocol/solana`.
+1. Install the reviewed SDK version: `npm install @svsprotocol/solana@0.4.0`.
 2. Construct the intended action without broadcasting it.
 3. Check bot readiness before submission.
 4. Submit the exact action through the signed SVS client.
@@ -60,6 +60,8 @@ if (result.ok !== true) {
 
 Use a unique request nonce for each signed submission. Do not retry the same signed body
 after an ambiguous response unless the SDK's retry-safe status confirms it is safe.
+The bot API key and request-signing secret are scoped SVS credentials, not wallet keys;
+store them in a secret manager and rotate them through the documented credential lifecycle.
 
 ## Protocol or wallet gate
 
